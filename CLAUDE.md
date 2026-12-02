@@ -37,7 +37,7 @@ firebase-multiplatform: the Firebase Android SDK API, plus a Kotlin-first API, f
 
 ## Key Versions (gradle/libs.versions.toml)
 
-- Kotlin: 2.4.21 (2.4+ is required by the SwiftPM import used on Apple targets)
+- Kotlin: 2.5.0 (2.4+ is required by the SwiftPM import used on Apple targets)
 - Coroutines: 1.10.2 (held below 1.11: see `.claude/skills/dependency-update/pins.txt`)
 - Serialization: 1.13.0
 - Firebase BOM: 35.2.0 (Android minSdk 24, which firebase-common 23 requires)
