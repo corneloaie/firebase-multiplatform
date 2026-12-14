@@ -1,6 +1,6 @@
 # Android SDK source compatibility of firebase-ai
-# Android SDK api.txt ref: 8aa789d9476a426677491eff71aee585b180e8d6
-# 100% of 889 public members available (889 identical, 0 mapped, 0 missing, 0 omitted)
+# Android SDK api.txt ref: d530b86e7516107f80b7b9b7f1e30b49d13e4800
+# 99% of 891 public members available (889 identical, 0 mapped, 2 missing, 0 omitted)
 #
 com.google.firebase.ai.Chat
   OK    Chat(GenerativeModel, List)
@@ -694,6 +694,7 @@ com.google.firebase.ai.type.LiveGenerationConfig.Builder
   OK    Builder setResponseModality(ResponseModality)
   OK    Builder setSpeechConfig(SpeechConfig)
   OK    Builder setTemperature(Float)
+  MISS  Builder setThinkingConfig(ThinkingConfig)
   OK    Builder setTopK(Integer)
   OK    Builder setTopP(Float)
   OK    ContextWindowCompressionConfig contextWindowCompression
@@ -706,6 +707,7 @@ com.google.firebase.ai.type.LiveGenerationConfig.Builder
   OK    ResponseModality responseModality
   OK    SpeechConfig speechConfig
   OK    Float temperature
+  MISS  ThinkingConfig thinkingConfig
   OK    Integer topK
   OK    Float topP
 com.google.firebase.ai.type.LiveGenerationConfig.Companion

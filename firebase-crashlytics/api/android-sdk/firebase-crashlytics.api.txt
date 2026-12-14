@@ -1,4 +1,4 @@
-// Source: https://raw.githubusercontent.com/firebase/firebase-android-sdk/8aa789d9476a426677491eff71aee585b180e8d6/firebase-crashlytics/api.txt
+// Source: https://raw.githubusercontent.com/firebase/firebase-android-sdk/d530b86e7516107f80b7b9b7f1e30b49d13e4800/firebase-crashlytics/api.txt
 // Signature format: 3.0
 package com.google.firebase.crashlytics {
 
