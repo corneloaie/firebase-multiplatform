@@ -1,4 +1,4 @@
-// Source: https://raw.githubusercontent.com/firebase/firebase-android-sdk/8aa789d9476a426677491eff71aee585b180e8d6/ai-logic/firebase-ai/api.txt
+// Source: https://raw.githubusercontent.com/firebase/firebase-android-sdk/d530b86e7516107f80b7b9b7f1e30b49d13e4800/ai-logic/firebase-ai/api.txt
 // Signature format: 3.0
 package com.google.firebase.ai {
 
@@ -1201,6 +1201,7 @@ package com.google.firebase.ai.type {
     method public com.google.firebase.ai.type.LiveGenerationConfig.Builder setResponseModality(com.google.firebase.ai.type.ResponseModality? responseModality);
     method public com.google.firebase.ai.type.LiveGenerationConfig.Builder setSpeechConfig(com.google.firebase.ai.type.SpeechConfig? speechConfig);
     method public com.google.firebase.ai.type.LiveGenerationConfig.Builder setTemperature(Float? temperature);
+    method public com.google.firebase.ai.type.LiveGenerationConfig.Builder setThinkingConfig(com.google.firebase.ai.type.ThinkingConfig? thinkingConfig);
     method public com.google.firebase.ai.type.LiveGenerationConfig.Builder setTopK(Integer? topK);
     method public com.google.firebase.ai.type.LiveGenerationConfig.Builder setTopP(Float? topP);
     field public com.google.firebase.ai.type.ContextWindowCompressionConfig? contextWindowCompression;
@@ -1213,6 +1214,7 @@ package com.google.firebase.ai.type {
     field public com.google.firebase.ai.type.ResponseModality? responseModality;
     field public com.google.firebase.ai.type.SpeechConfig? speechConfig;
     field public Float? temperature;
+    field public com.google.firebase.ai.type.ThinkingConfig? thinkingConfig;
     field public Integer? topK;
     field public Float? topP;
   }
