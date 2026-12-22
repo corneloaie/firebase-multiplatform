@@ -61,6 +61,9 @@ import kotlin.jvm.JvmField
  *
  * @property realtimeInputConfig Configures realtime input for the session.
  *
+ * @property thinkingConfig Configuration for controlling the model's thinking behavior. Not applied on Apple platforms,
+ * whose SDK has no thinking configuration for the Live API.
+ *
  * Refer to the
  * [Control generated output](https://cloud.google.com/vertex-ai/generative-ai/docs/multimodal/control-generated-output)
  * guide for more details.
@@ -80,6 +83,7 @@ private constructor(
     internal val outputAudioTranscription: AudioTranscriptionConfig?,
     internal val contextWindowCompression: ContextWindowCompressionConfig?,
     internal val realtimeInputConfig: RealtimeInputConfig?,
+    internal val thinkingConfig: ThinkingConfig?,
 ) {
     /**
      * Builder for creating a [LiveGenerationConfig].
@@ -110,6 +114,8 @@ private constructor(
      * @property contextWindowCompression see [LiveGenerationConfig.contextWindowCompression]
      *
      * @property realtimeInputConfig see [LiveGenerationConfig.realtimeInputConfig]
+     *
+     * @property thinkingConfig see [LiveGenerationConfig.thinkingConfig]
      */
     public class Builder {
         @JvmField public var temperature: Float? = null
@@ -135,6 +141,8 @@ private constructor(
         @JvmField public var contextWindowCompression: ContextWindowCompressionConfig? = null
 
         @JvmField public var realtimeInputConfig: RealtimeInputConfig? = null
+
+        @JvmField public var thinkingConfig: ThinkingConfig? = null
 
         public fun setTemperature(temperature: Float?): Builder = apply {
             this.temperature = temperature
@@ -173,6 +181,10 @@ private constructor(
             this.realtimeInputConfig = config
         }
 
+        public fun setThinkingConfig(thinkingConfig: ThinkingConfig?): Builder = apply {
+            this.thinkingConfig = thinkingConfig
+        }
+
         /** Create a new [LiveGenerationConfig] with the attached arguments. */
         public fun build(): LiveGenerationConfig = LiveGenerationConfig(
             temperature = temperature,
@@ -187,6 +199,7 @@ private constructor(
             outputAudioTranscription = outputAudioTranscription,
             contextWindowCompression = contextWindowCompression,
             realtimeInputConfig = realtimeInputConfig,
+            thinkingConfig = thinkingConfig,
         )
     }
 
