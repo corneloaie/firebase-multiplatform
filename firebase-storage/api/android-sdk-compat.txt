@@ -1,5 +1,5 @@
 # Android SDK source compatibility of firebase-storage
-# Android SDK api.txt ref: 8aa789d9476a426677491eff71aee585b180e8d6
+# Android SDK api.txt ref: d530b86e7516107f80b7b9b7f1e30b49d13e4800
 # 100% of 166 public members available (161 identical, 5 mapped, 0 missing, 0 omitted)
 #
 com.google.firebase.storage.CancellableTask

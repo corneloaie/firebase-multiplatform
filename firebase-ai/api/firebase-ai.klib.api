@@ -936,6 +936,9 @@ final class com.google.firebase.ai.type/LiveGenerationConfig { // com.google.fir
         final var temperature // com.google.firebase.ai.type/LiveGenerationConfig.Builder.temperature|{}temperature[0]
             final fun <get-temperature>(): kotlin/Float? // com.google.firebase.ai.type/LiveGenerationConfig.Builder.temperature.<get-temperature>|<get-temperature>(){}[0]
             final fun <set-temperature>(kotlin/Float?) // com.google.firebase.ai.type/LiveGenerationConfig.Builder.temperature.<set-temperature>|<set-temperature>(kotlin.Float?){}[0]
+        final var thinkingConfig // com.google.firebase.ai.type/LiveGenerationConfig.Builder.thinkingConfig|{}thinkingConfig[0]
+            final fun <get-thinkingConfig>(): com.google.firebase.ai.type/ThinkingConfig? // com.google.firebase.ai.type/LiveGenerationConfig.Builder.thinkingConfig.<get-thinkingConfig>|<get-thinkingConfig>(){}[0]
+            final fun <set-thinkingConfig>(com.google.firebase.ai.type/ThinkingConfig?) // com.google.firebase.ai.type/LiveGenerationConfig.Builder.thinkingConfig.<set-thinkingConfig>|<set-thinkingConfig>(com.google.firebase.ai.type.ThinkingConfig?){}[0]
         final var topK // com.google.firebase.ai.type/LiveGenerationConfig.Builder.topK|{}topK[0]
             final fun <get-topK>(): kotlin/Int? // com.google.firebase.ai.type/LiveGenerationConfig.Builder.topK.<get-topK>|<get-topK>(){}[0]
             final fun <set-topK>(kotlin/Int?) // com.google.firebase.ai.type/LiveGenerationConfig.Builder.topK.<set-topK>|<set-topK>(kotlin.Int?){}[0]
@@ -954,6 +957,7 @@ final class com.google.firebase.ai.type/LiveGenerationConfig { // com.google.fir
         final fun setResponseModality(com.google.firebase.ai.type/ResponseModality?): com.google.firebase.ai.type/LiveGenerationConfig.Builder // com.google.firebase.ai.type/LiveGenerationConfig.Builder.setResponseModality|setResponseModality(com.google.firebase.ai.type.ResponseModality?){}[0]
         final fun setSpeechConfig(com.google.firebase.ai.type/SpeechConfig?): com.google.firebase.ai.type/LiveGenerationConfig.Builder // com.google.firebase.ai.type/LiveGenerationConfig.Builder.setSpeechConfig|setSpeechConfig(com.google.firebase.ai.type.SpeechConfig?){}[0]
         final fun setTemperature(kotlin/Float?): com.google.firebase.ai.type/LiveGenerationConfig.Builder // com.google.firebase.ai.type/LiveGenerationConfig.Builder.setTemperature|setTemperature(kotlin.Float?){}[0]
+        final fun setThinkingConfig(com.google.firebase.ai.type/ThinkingConfig?): com.google.firebase.ai.type/LiveGenerationConfig.Builder // com.google.firebase.ai.type/LiveGenerationConfig.Builder.setThinkingConfig|setThinkingConfig(com.google.firebase.ai.type.ThinkingConfig?){}[0]
         final fun setTopK(kotlin/Int?): com.google.firebase.ai.type/LiveGenerationConfig.Builder // com.google.firebase.ai.type/LiveGenerationConfig.Builder.setTopK|setTopK(kotlin.Int?){}[0]
         final fun setTopP(kotlin/Float?): com.google.firebase.ai.type/LiveGenerationConfig.Builder // com.google.firebase.ai.type/LiveGenerationConfig.Builder.setTopP|setTopP(kotlin.Float?){}[0]
     }
