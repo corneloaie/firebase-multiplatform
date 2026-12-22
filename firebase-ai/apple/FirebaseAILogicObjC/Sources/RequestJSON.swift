@@ -531,6 +531,7 @@ enum RequestJSON {
       return nil
     }
     // The initializer that takes the sampling parameters is deprecated (Gemini 3 ignores them); Android sends them.
+    // The SDK has no thinking configuration for the Live API, so the generation config's `thinkingConfig` is dropped.
     return LiveGenerationConfig(
       temperature: config?.float("temperature"),
       topP: config?.float("topP"),

@@ -543,6 +543,7 @@ internal fun LiveGenerationConfig.toJson(): JsonObject = buildJsonObject {
     putIfNotNull("frequencyPenalty", frequencyPenalty)
     putIfNotNull("speechConfig", speechConfig?.toJson())
     putIfNotNull("responseModalities", responseModality?.let { listOf(it.toJson()).toJsonArray() })
+    putIfNotNull("thinkingConfig", thinkingConfig?.toJson())
 }
 
 private fun ActivityDetectionConfig.toJson(): JsonObject = buildJsonObject {

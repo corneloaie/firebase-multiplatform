@@ -22,5 +22,6 @@ applied on JS and Wasm.
 
 On Apple platforms the iOS SDK has no JSON Schema in its configuration, so the JSON schemas of `generateObject` and of
 automatic functions are sent as the equivalent OpenAPI schemas; it also has no `displayName` for inline data, no `parts`
-in function responses and no total request timeout (`RequestOptions.timeout` limits the time without data), and its
-Live API sends realtime audio as `audio/pcm`.
+in function responses and no total request timeout (`RequestOptions.timeout` limits the time without data). Its Live API
+sends realtime audio as `audio/pcm` and has no thinking configuration, so `LiveGenerationConfig.thinkingConfig` is not
+applied there.
