@@ -9,7 +9,6 @@ import io.github.corneloaie.firebase.FirebaseOptions
 import io.github.corneloaie.firebase.apps
 import io.github.corneloaie.firebase.initialize
 import io.github.corneloaie.firebase.runTest
-import kotlinx.datetime.Instant
 import kotlin.test.AfterTest
 import kotlin.test.BeforeTest
 import kotlin.test.Ignore
@@ -19,6 +18,7 @@ import kotlin.test.assertFalse
 import kotlin.time.Duration.Companion.minutes
 import kotlin.time.Duration.Companion.seconds
 import kotlin.time.ExperimentalTime
+import kotlin.time.Instant
 
 expect val context: Any
 expect annotation class IgnoreForAndroidUnitTest()

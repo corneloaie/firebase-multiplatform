@@ -1,7 +1,7 @@
 package io.github.corneloaie.firebase.remoteconfig
 
-import kotlinx.datetime.Instant
 import kotlin.time.ExperimentalTime
+import kotlin.time.Instant
 
 /** Wraps the current state of the [FirebaseRemoteConfig] singleton object. */
 @OptIn(ExperimentalTime::class)
