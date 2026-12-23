@@ -7,10 +7,10 @@ package io.github.corneloaie.firebase.remoteconfig
 import io.github.corneloaie.firebase.Firebase
 import io.github.corneloaie.firebase.FirebaseApp
 import kotlinx.coroutines.tasks.await
-import kotlinx.datetime.Instant
 import kotlin.time.Duration
 import kotlin.time.Duration.Companion.seconds
 import kotlin.time.ExperimentalTime
+import kotlin.time.Instant
 import com.google.firebase.remoteconfig.FirebaseRemoteConfig as CompatFirebaseRemoteConfig
 import com.google.firebase.remoteconfig.FirebaseRemoteConfigInfo as CompatFirebaseRemoteConfigInfo
 import com.google.firebase.remoteconfig.FirebaseRemoteConfigSettings as CompatFirebaseRemoteConfigSettings
