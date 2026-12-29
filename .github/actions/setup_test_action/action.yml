@@ -47,7 +47,9 @@ runs:
 
     - name: Install Firebase tools
       shell: bash
-      run: npm install -g firebase-tools wait-on
+      # firebase-tools 16 runs the emulators only on Java 25 or later, and these jobs run on JDK 21 (Gradle needs it).
+      # Stay on 15.x until the emulators get a JDK 25 of their own here.
+      run: npm install -g firebase-tools@15 wait-on
 
     - name: Install test functions dependencies
       shell: bash
@@ -57,4 +59,5 @@ runs:
       shell: bash
       run: |
         firebase emulators:start --config=./test/firebase.json &
-        wait-on tcp:127.0.0.1:9099 tcp:127.0.0.1:5001 tcp:127.0.0.1:9399
+        # Fail the step if the emulators haven't started in 10 minutes, rather than waiting until the job times out.
+        wait-on --timeout 10m tcp:127.0.0.1:9099 tcp:127.0.0.1:5001 tcp:127.0.0.1:9399
