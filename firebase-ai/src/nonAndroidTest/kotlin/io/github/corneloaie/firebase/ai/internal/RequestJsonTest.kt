@@ -221,11 +221,12 @@ class RequestJsonTest {
             speechConfig = SpeechConfig(Voice("Puck"), "en-US")
             inputAudioTranscription = com.google.firebase.ai.type.AudioTranscriptionConfig()
             contextWindowCompression = ContextWindowCompressionConfig(triggerTokens = 1000, slidingWindow = SlidingWindow(500))
+            thinkingConfig = thinkingConfig { thinkingLevel = ThinkingLevel.LOW }
         }
         assertJson(
             """
                 {
-                  "generationConfig": {"temperature": 0.5, "speechConfig": {"voiceConfig": {"prebuiltVoiceConfig": {"voiceName": "Puck"}}, "languageCode": "en-US"}, "responseModalities": ["AUDIO"]},
+                  "generationConfig": {"temperature": 0.5, "speechConfig": {"voiceConfig": {"prebuiltVoiceConfig": {"voiceName": "Puck"}}, "languageCode": "en-US"}, "responseModalities": ["AUDIO"], "thinkingConfig": {"thinkingLevel": "LOW"}},
                   "systemInstruction": {"role": "user", "parts": [{"text": "Hi", "thought": false}]},
                   "inputAudioTranscription": {},
                   "sessionResumption": {"handle": "h"},
